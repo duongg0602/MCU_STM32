@@ -1,0 +1,22 @@
+16:45:20 **** Incremental Build of configuration Debug for project ex6 ****
+make -j12 all 
+arm-none-eabi-gcc -o "ex6.elf" @"objects.list"   -mcpu=cortex-m3 -T"D:\IoT\MCU_STM32\lab2\ex6\STM32F103C6TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ex6.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ex6.elf
+ 
+arm-none-eabi-size   ex6.elf 
+arm-none-eabi-objdump -h -S  ex6.elf  > "ex6.list"
+arm-none-eabi-objcopy  -O ihex  ex6.elf  "ex6.hex"
+arm-none-eabi-objcopy  -O binary  ex6.elf  "ex6.bin"
+   text	   data	    bss	    dec	    hex	filename
+   7032	     24	   1648	   8704	   2200	ex6.elf
+Finished building: default.size.stdout
+ 
+Finished building: ex6.hex
+Finished building: ex6.bin
+ 
+ 
+Finished building: ex6.list
+ 
+
+16:45:20 Build Finished. 0 errors, 0 warnings. (took 402ms)
+
