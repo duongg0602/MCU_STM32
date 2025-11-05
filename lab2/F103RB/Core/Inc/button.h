@@ -1,0 +1,21 @@
+/*
+ * button.h
+ *
+ *  Created on: Sep 27, 2025
+ *      Author: ASUS_PC
+ */
+
+#ifndef INC_BUTTON_H_
+#define INC_BUTTON_H_
+
+#include "main.h"
+
+#define NORMAL_STATE SET
+#define PRESSED_STATE RESET
+
+extern int button1_flag;
+int isButton1Pressed();
+void getKeyInput();
+int isButton1LongPressed();
+
+#endif /* INC_BUTTON_H_ */
