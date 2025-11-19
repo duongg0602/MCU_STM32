@@ -1,0 +1,8 @@
+led_display.c:17:6:init_counter	4	static
+led_display.c:22:6:updateBufferStatus	8	static
+led_display.c:38:6:display7SEG	16	static
+led_display.c:84:6:LedScanning1	16	static
+led_display.c:100:6:LedScanning2	16	static
+led_display.c:117:6:normalMode	8	static
+led_display.c:193:6:updateMode	8	static
+led_display.c:233:6:blinkLed	8	static
