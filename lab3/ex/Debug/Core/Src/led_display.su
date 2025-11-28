@@ -1,0 +1,4 @@
+led_display.c:15:6:init_counter	4	static
+led_display.c:20:6:display7SEG	16	static
+led_display.c:66:6:LedScanning	16	static
+led_display.c:93:6:normalMode	8	static

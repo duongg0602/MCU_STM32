@@ -1,0 +1,2 @@
+processing.c:33:6:command_parser_fsm	16	static
+processing.c:64:6:uart_communication_fsm	8	static

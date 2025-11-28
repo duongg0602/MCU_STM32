@@ -1,0 +1,7 @@
+22:11:54 **** Incremental Build of configuration Debug for project ex10 ****
+make -j12 all 
+arm-none-eabi-size   ex10.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8672	     40	   1688	  10400	   28a0	ex10.elf
+Finished building: default.size.stdout
+ 

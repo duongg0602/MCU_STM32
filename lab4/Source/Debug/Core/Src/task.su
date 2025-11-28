@@ -1,0 +1,3 @@
+task.c:9:6:switch_mode	4	static
+task.c:18:6:mode2	4	static
+task.c:25:6:mode3	4	static
